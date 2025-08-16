@@ -1,0 +1,22 @@
+# Object files
+*.o
+
+# Executables
+a.out
+*.exe
+
+# Temporary files and backups
+*~
+*.swp
+.#*
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE-specific files
+.vscode/
+.idea/
+*.vcxproj
+*.sln
