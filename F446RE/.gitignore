@@ -1,0 +1,4 @@
+**/*.elf
+**/*.bin
+*/*zig-out
+**/*zig-cache
